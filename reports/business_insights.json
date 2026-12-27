@@ -1,0 +1,1898 @@
+{
+  "dataset_summary": {
+    "source_file": "data/final_dataset.csv",
+    "total_records": 21123,
+    "total_columns": 37,
+    "standardized_cities": 40,
+    "valid_disclosed_salaries": 2208
+  },
+  "job_demand_analysis": {
+    "total_jobs": 21123,
+    "unique_job_titles": 13128,
+    "role_distribution": [
+      {
+        "role_category": "Data Scientist",
+        "job_count": 5726,
+        "share_pct": 27.11
+      },
+      {
+        "role_category": "Data Analyst",
+        "job_count": 4451,
+        "share_pct": 21.07
+      },
+      {
+        "role_category": "Business Analyst",
+        "job_count": 4122,
+        "share_pct": 19.51
+      },
+      {
+        "role_category": "Machine Learning Engineer",
+        "job_count": 3605,
+        "share_pct": 17.07
+      },
+      {
+        "role_category": "Data Engineer",
+        "job_count": 1700,
+        "share_pct": 8.05
+      },
+      {
+        "role_category": "Python Developer",
+        "job_count": 1519,
+        "share_pct": 7.19
+      }
+    ],
+    "top_10_job_titles": [
+      {
+        "job_title": "Business Analyst",
+        "job_count": 754,
+        "share_pct": 3.57
+      },
+      {
+        "job_title": "Data Engineer",
+        "job_count": 724,
+        "share_pct": 3.43
+      },
+      {
+        "job_title": "Data Scientist",
+        "job_count": 440,
+        "share_pct": 2.08
+      },
+      {
+        "job_title": "Data Analyst",
+        "job_count": 364,
+        "share_pct": 1.72
+      },
+      {
+        "job_title": "Senior Data Engineer",
+        "job_count": 204,
+        "share_pct": 0.97
+      },
+      {
+        "job_title": "Python Developer",
+        "job_count": 203,
+        "share_pct": 0.96
+      },
+      {
+        "job_title": "Senior Data Scientist",
+        "job_count": 156,
+        "share_pct": 0.74
+      },
+      {
+        "job_title": "Machine Learning Engineer",
+        "job_count": 130,
+        "share_pct": 0.62
+      },
+      {
+        "job_title": "Senior Business Analyst",
+        "job_count": 113,
+        "share_pct": 0.53
+      },
+      {
+        "job_title": "Azure Data Engineer",
+        "job_count": 109,
+        "share_pct": 0.52
+      }
+    ],
+    "concentration": {
+      "top_3_role_categories_share_pct": 67.69,
+      "top_10_exact_titles_share_pct": 15.14,
+      "role_hhi": 0.1967
+    },
+    "work_mode_distribution": [
+      {
+        "work_mode": "On-site",
+        "job_count": 17039,
+        "share_pct": 80.67
+      },
+      {
+        "work_mode": "Remote",
+        "job_count": 2110,
+        "share_pct": 9.99
+      },
+      {
+        "work_mode": "Hybrid",
+        "job_count": 1974,
+        "share_pct": 9.35
+      }
+    ],
+    "posted_within_7_days_count": 6048,
+    "posted_within_7_days_pct": 28.63
+  },
+  "salary_analysis": {
+    "valid_disclosed_count": 2208,
+    "disclosed_share_pct": 10.45,
+    "undisclosed_excluded_count": 18915,
+    "overall": {
+      "n": 2208,
+      "mean": 15.06,
+      "median": 13.5,
+      "std": 10.79,
+      "min": 0.5,
+      "p10": 3.12,
+      "q25": 6.25,
+      "q75": 22.5,
+      "p90": 27.5,
+      "max": 87.5,
+      "iqr": 16.25,
+      "upper_outlier_fence": 46.88,
+      "outlier_count": 23,
+      "outlier_share_pct": 1.04
+    },
+    "salary_tier_breakdown": [
+      {
+        "salary_tier": "Entry (<3 LPA)",
+        "job_count": 194,
+        "share_of_disclosed_pct": 8.79
+      },
+      {
+        "salary_tier": "Junior (3-6 LPA)",
+        "job_count": 333,
+        "share_of_disclosed_pct": 15.08
+      },
+      {
+        "salary_tier": "Mid (6-10 LPA)",
+        "job_count": 286,
+        "share_of_disclosed_pct": 12.95
+      },
+      {
+        "salary_tier": "Senior (10-20 LPA)",
+        "job_count": 690,
+        "share_of_disclosed_pct": 31.25
+      },
+      {
+        "salary_tier": "Leadership (20+ LPA)",
+        "job_count": 705,
+        "share_of_disclosed_pct": 31.93
+      }
+    ],
+    "by_role_category": [
+      {
+        "role_category": "Data Scientist",
+        "n": 612,
+        "mean": 18.58,
+        "median": 17.5,
+        "std": 10.75,
+        "min": 0.5,
+        "p10": 5.0,
+        "q25": 10.5,
+        "q75": 24.5,
+        "p90": 32.5,
+        "max": 87.5,
+        "iqr": 14.0,
+        "upper_outlier_fence": 45.5,
+        "outlier_count": 7,
+        "outlier_share_pct": 1.14
+      },
+      {
+        "role_category": "Data Engineer",
+        "n": 175,
+        "mean": 17.46,
+        "median": 17.5,
+        "std": 10.0,
+        "min": 0.5,
+        "p10": 5.8,
+        "q25": 10.75,
+        "q75": 22.5,
+        "p90": 28.1,
+        "max": 70.0,
+        "iqr": 11.75,
+        "upper_outlier_fence": 40.12,
+        "outlier_count": 3,
+        "outlier_share_pct": 1.71
+      },
+      {
+        "role_category": "Python Developer",
+        "n": 196,
+        "mean": 15.86,
+        "median": 15.0,
+        "std": 8.03,
+        "min": 0.5,
+        "p10": 5.45,
+        "q25": 9.88,
+        "q75": 21.31,
+        "p90": 25.88,
+        "max": 40.0,
+        "iqr": 11.44,
+        "upper_outlier_fence": 38.47,
+        "outlier_count": 1,
+        "outlier_share_pct": 0.51
+      },
+      {
+        "role_category": "Machine Learning Engineer",
+        "n": 366,
+        "mean": 16.3,
+        "median": 13.38,
+        "std": 13.73,
+        "min": 0.5,
+        "p10": 2.5,
+        "q25": 5.5,
+        "q75": 22.5,
+        "p90": 32.5,
+        "max": 87.5,
+        "iqr": 17.0,
+        "upper_outlier_fence": 48.0,
+        "outlier_count": 12,
+        "outlier_share_pct": 3.28
+      },
+      {
+        "role_category": "Business Analyst",
+        "n": 373,
+        "mean": 13.68,
+        "median": 12.0,
+        "std": 8.96,
+        "min": 0.5,
+        "p10": 3.12,
+        "q25": 7.0,
+        "q75": 20.0,
+        "p90": 25.5,
+        "max": 60.0,
+        "iqr": 13.0,
+        "upper_outlier_fence": 39.5,
+        "outlier_count": 4,
+        "outlier_share_pct": 1.07
+      },
+      {
+        "role_category": "Data Analyst",
+        "n": 486,
+        "mean": 9.57,
+        "median": 6.5,
+        "std": 8.25,
+        "min": 0.5,
+        "p10": 2.5,
+        "q25": 3.75,
+        "q75": 13.5,
+        "p90": 21.5,
+        "max": 75.0,
+        "iqr": 9.75,
+        "upper_outlier_fence": 28.12,
+        "outlier_count": 15,
+        "outlier_share_pct": 3.09
+      }
+    ],
+    "by_city_min_10": [
+      {
+        "city": "Hyderabad",
+        "n": 120,
+        "mean": 19.86,
+        "median": 20.0,
+        "std": 9.09,
+        "min": 1.75,
+        "p10": 8.35,
+        "q25": 14.5,
+        "q75": 25.12,
+        "p90": 30.0,
+        "max": 52.5,
+        "iqr": 10.62,
+        "upper_outlier_fence": 41.06,
+        "outlier_count": 3,
+        "outlier_share_pct": 2.5
+      },
+      {
+        "city": "Pune",
+        "n": 290,
+        "mean": 18.21,
+        "median": 18.12,
+        "std": 10.01,
+        "min": 0.5,
+        "p10": 4.5,
+        "q25": 11.5,
+        "q75": 22.5,
+        "p90": 32.5,
+        "max": 50.0,
+        "iqr": 11.0,
+        "upper_outlier_fence": 39.0,
+        "outlier_count": 8,
+        "outlier_share_pct": 2.76
+      },
+      {
+        "city": "Bangalore",
+        "n": 237,
+        "mean": 16.09,
+        "median": 16.5,
+        "std": 8.83,
+        "min": 0.5,
+        "p10": 3.5,
+        "q25": 9.0,
+        "q75": 21.75,
+        "p90": 27.5,
+        "max": 42.5,
+        "iqr": 12.75,
+        "upper_outlier_fence": 40.88,
+        "outlier_count": 1,
+        "outlier_share_pct": 0.42
+      },
+      {
+        "city": "Remote",
+        "n": 106,
+        "mean": 14.89,
+        "median": 15.0,
+        "std": 10.48,
+        "min": 0.6,
+        "p10": 1.62,
+        "q25": 5.5,
+        "q75": 20.0,
+        "p90": 28.12,
+        "max": 50.0,
+        "iqr": 14.5,
+        "upper_outlier_fence": 41.75,
+        "outlier_count": 2,
+        "outlier_share_pct": 1.89
+      },
+      {
+        "city": "Chennai",
+        "n": 293,
+        "mean": 16.2,
+        "median": 15.0,
+        "std": 11.07,
+        "min": 0.5,
+        "p10": 3.0,
+        "q25": 8.0,
+        "q75": 22.5,
+        "p90": 30.0,
+        "max": 75.0,
+        "iqr": 14.5,
+        "upper_outlier_fence": 44.25,
+        "outlier_count": 3,
+        "outlier_share_pct": 1.02
+      },
+      {
+        "city": "Gurgaon",
+        "n": 194,
+        "mean": 14.78,
+        "median": 13.25,
+        "std": 11.1,
+        "min": 0.5,
+        "p10": 2.75,
+        "q25": 5.06,
+        "q75": 21.44,
+        "p90": 30.0,
+        "max": 65.0,
+        "iqr": 16.38,
+        "upper_outlier_fence": 46.0,
+        "outlier_count": 2,
+        "outlier_share_pct": 1.03
+      },
+      {
+        "city": "Mumbai",
+        "n": 331,
+        "mean": 15.51,
+        "median": 12.5,
+        "std": 12.37,
+        "min": 0.6,
+        "p10": 4.5,
+        "q25": 7.5,
+        "q75": 20.38,
+        "p90": 27.5,
+        "max": 87.5,
+        "iqr": 12.88,
+        "upper_outlier_fence": 39.69,
+        "outlier_count": 11,
+        "outlier_share_pct": 3.32
+      },
+      {
+        "city": "Delhi",
+        "n": 68,
+        "mean": 13.6,
+        "median": 11.5,
+        "std": 10.38,
+        "min": 0.5,
+        "p10": 3.5,
+        "q25": 5.09,
+        "q75": 20.19,
+        "p90": 27.5,
+        "max": 45.0,
+        "iqr": 15.09,
+        "upper_outlier_fence": 42.83,
+        "outlier_count": 2,
+        "outlier_share_pct": 2.94
+      },
+      {
+        "city": "Noida",
+        "n": 270,
+        "mean": 13.11,
+        "median": 10.0,
+        "std": 11.54,
+        "min": 0.55,
+        "p10": 3.0,
+        "q25": 4.62,
+        "q75": 20.0,
+        "p90": 25.0,
+        "max": 85.0,
+        "iqr": 15.38,
+        "upper_outlier_fence": 43.06,
+        "outlier_count": 7,
+        "outlier_share_pct": 2.59
+      },
+      {
+        "city": "Kolkata",
+        "n": 148,
+        "mean": 10.88,
+        "median": 7.62,
+        "std": 8.94,
+        "min": 0.5,
+        "p10": 1.88,
+        "q25": 4.0,
+        "q75": 17.12,
+        "p90": 22.88,
+        "max": 41.25,
+        "iqr": 13.12,
+        "upper_outlier_fence": 36.81,
+        "outlier_count": 1,
+        "outlier_share_pct": 0.68
+      },
+      {
+        "city": "Ahmedabad",
+        "n": 140,
+        "mean": 8.56,
+        "median": 6.5,
+        "std": 6.78,
+        "min": 0.88,
+        "p10": 2.75,
+        "q25": 4.19,
+        "q75": 10.06,
+        "p90": 17.5,
+        "max": 42.5,
+        "iqr": 5.88,
+        "upper_outlier_fence": 18.88,
+        "outlier_count": 13,
+        "outlier_share_pct": 9.29
+      }
+    ],
+    "by_experience_tier": [
+      {
+        "experience_tier": "Fresher",
+        "n": 18,
+        "mean": 3.35,
+        "median": 3.25,
+        "std": 1.44,
+        "min": 1.0,
+        "p10": 1.5,
+        "q25": 2.41,
+        "q75": 4.19,
+        "p90": 5.23,
+        "max": 6.0,
+        "iqr": 1.78,
+        "upper_outlier_fence": 6.86,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0
+      },
+      {
+        "experience_tier": "Junior (0-2 Yrs)",
+        "n": 490,
+        "mean": 6.15,
+        "median": 4.5,
+        "std": 4.52,
+        "min": 0.5,
+        "p10": 2.38,
+        "q25": 3.25,
+        "q75": 7.5,
+        "p90": 12.5,
+        "max": 28.75,
+        "iqr": 4.25,
+        "upper_outlier_fence": 13.88,
+        "outlier_count": 33,
+        "outlier_share_pct": 6.73
+      },
+      {
+        "experience_tier": "Mid (3-5 Yrs)",
+        "n": 883,
+        "mean": 14.54,
+        "median": 13.5,
+        "std": 7.77,
+        "min": 0.5,
+        "p10": 5.42,
+        "q25": 8.5,
+        "q75": 20.0,
+        "p90": 25.0,
+        "max": 42.5,
+        "iqr": 11.5,
+        "upper_outlier_fence": 37.25,
+        "outlier_count": 3,
+        "outlier_share_pct": 0.34
+      },
+      {
+        "experience_tier": "Senior (6-8 Yrs)",
+        "n": 591,
+        "mean": 20.9,
+        "median": 20.25,
+        "std": 9.38,
+        "min": 0.5,
+        "p10": 10.0,
+        "q25": 15.0,
+        "q75": 25.5,
+        "p90": 32.5,
+        "max": 75.0,
+        "iqr": 10.5,
+        "upper_outlier_fence": 41.25,
+        "outlier_count": 15,
+        "outlier_share_pct": 2.54
+      },
+      {
+        "experience_tier": "Lead/Architect (9+ Yrs)",
+        "n": 161,
+        "mean": 29.12,
+        "median": 26.25,
+        "std": 15.42,
+        "min": 0.8,
+        "p10": 14.0,
+        "q25": 17.5,
+        "q75": 33.75,
+        "p90": 45.0,
+        "max": 87.5,
+        "iqr": 16.25,
+        "upper_outlier_fence": 58.12,
+        "outlier_count": 10,
+        "outlier_share_pct": 6.21
+      },
+      {
+        "experience_tier": "Unknown / Unparsed",
+        "n": 65,
+        "mean": 4.7,
+        "median": 2.25,
+        "std": 6.84,
+        "min": 0.5,
+        "p10": 0.74,
+        "q25": 1.44,
+        "q75": 3.62,
+        "p90": 11.5,
+        "max": 35.0,
+        "iqr": 2.19,
+        "upper_outlier_fence": 6.9,
+        "outlier_count": 12,
+        "outlier_share_pct": 18.46
+      }
+    ],
+    "experience_vs_salary_correlation": {
+      "sample_n": 2143,
+      "pearson_r": 0.6482,
+      "spearman_rho": 0.6828
+    }
+  },
+  "skills_analysis": {
+    "jobs_with_skills": 20636,
+    "jobs_missing_skills": 487,
+    "unique_skills_count": 10633,
+    "top_20_skills": [
+      {
+        "skill": "Python",
+        "skill_norm": "python",
+        "job_mentions": 3740,
+        "share_of_skilled_jobs_pct": 18.12
+      },
+      {
+        "skill": "Data analysis",
+        "skill_norm": "data analysis",
+        "job_mentions": 3510,
+        "share_of_skilled_jobs_pct": 17.01
+      },
+      {
+        "skill": "Machine learning",
+        "skill_norm": "machine learning",
+        "job_mentions": 3121,
+        "share_of_skilled_jobs_pct": 15.12
+      },
+      {
+        "skill": "SQL",
+        "skill_norm": "sql",
+        "job_mentions": 2571,
+        "share_of_skilled_jobs_pct": 12.46
+      },
+      {
+        "skill": "Analytical",
+        "skill_norm": "analytical",
+        "job_mentions": 2242,
+        "share_of_skilled_jobs_pct": 10.86
+      },
+      {
+        "skill": "Business analysis",
+        "skill_norm": "business analysis",
+        "job_mentions": 2192,
+        "share_of_skilled_jobs_pct": 10.62
+      },
+      {
+        "skill": "Artificial Intelligence",
+        "skill_norm": "artificial intelligence",
+        "job_mentions": 1944,
+        "share_of_skilled_jobs_pct": 9.42
+      },
+      {
+        "skill": "Automation",
+        "skill_norm": "automation",
+        "job_mentions": 1877,
+        "share_of_skilled_jobs_pct": 9.1
+      },
+      {
+        "skill": "Computer science",
+        "skill_norm": "computer science",
+        "job_mentions": 1541,
+        "share_of_skilled_jobs_pct": 7.47
+      },
+      {
+        "skill": "Project management",
+        "skill_norm": "project management",
+        "job_mentions": 1482,
+        "share_of_skilled_jobs_pct": 7.18
+      },
+      {
+        "skill": "Analytics",
+        "skill_norm": "analytics",
+        "job_mentions": 1470,
+        "share_of_skilled_jobs_pct": 7.12
+      },
+      {
+        "skill": "Data",
+        "skill_norm": "data",
+        "job_mentions": 1377,
+        "share_of_skilled_jobs_pct": 6.67
+      },
+      {
+        "skill": "Agile",
+        "skill_norm": "agile",
+        "job_mentions": 1263,
+        "share_of_skilled_jobs_pct": 6.12
+      },
+      {
+        "skill": "Business Analyst",
+        "skill_norm": "business analyst",
+        "job_mentions": 1102,
+        "share_of_skilled_jobs_pct": 5.34
+      },
+      {
+        "skill": "power bi",
+        "skill_norm": "power bi",
+        "job_mentions": 1024,
+        "share_of_skilled_jobs_pct": 4.96
+      },
+      {
+        "skill": "Data modeling",
+        "skill_norm": "data modeling",
+        "job_mentions": 971,
+        "share_of_skilled_jobs_pct": 4.71
+      },
+      {
+        "skill": "Data quality",
+        "skill_norm": "data quality",
+        "job_mentions": 954,
+        "share_of_skilled_jobs_pct": 4.62
+      },
+      {
+        "skill": "Data Engineering",
+        "skill_norm": "data engineering",
+        "job_mentions": 919,
+        "share_of_skilled_jobs_pct": 4.45
+      },
+      {
+        "skill": "Coding",
+        "skill_norm": "coding",
+        "job_mentions": 913,
+        "share_of_skilled_jobs_pct": 4.42
+      },
+      {
+        "skill": "GCP",
+        "skill_norm": "gcp",
+        "job_mentions": 888,
+        "share_of_skilled_jobs_pct": 4.3
+      }
+    ],
+    "programming_languages": {
+      "jobs_mentioning_any_language": 6595,
+      "share_of_skilled_jobs_pct": 31.96,
+      "skills": [
+        {
+          "skill": "Python",
+          "skill_norm": "python",
+          "job_mentions": 3740,
+          "share_of_skilled_jobs_pct": 18.12
+        },
+        {
+          "skill": "SQL",
+          "skill_norm": "sql",
+          "job_mentions": 2571,
+          "share_of_skilled_jobs_pct": 12.46
+        },
+        {
+          "skill": "Javascript",
+          "skill_norm": "javascript",
+          "job_mentions": 803,
+          "share_of_skilled_jobs_pct": 3.89
+        },
+        {
+          "skill": "C++",
+          "skill_norm": "c++",
+          "job_mentions": 438,
+          "share_of_skilled_jobs_pct": 2.12
+        },
+        {
+          "skill": "Java",
+          "skill_norm": "java",
+          "job_mentions": 423,
+          "share_of_skilled_jobs_pct": 2.05
+        },
+        {
+          "skill": "SCALA",
+          "skill_norm": "scala",
+          "job_mentions": 393,
+          "share_of_skilled_jobs_pct": 1.9
+        },
+        {
+          "skill": "R",
+          "skill_norm": "r",
+          "job_mentions": 63,
+          "share_of_skilled_jobs_pct": 0.31
+        },
+        {
+          "skill": "Typescript",
+          "skill_norm": "typescript",
+          "job_mentions": 39,
+          "share_of_skilled_jobs_pct": 0.19
+        }
+      ]
+    },
+    "ai_ml_skills": {
+      "jobs_mentioning_any_ai_ml": 5060,
+      "share_of_skilled_jobs_pct": 24.52,
+      "skills": [
+        {
+          "skill": "Machine learning",
+          "skill_norm": "machine learning",
+          "job_mentions": 3121,
+          "share_of_skilled_jobs_pct": 15.12
+        },
+        {
+          "skill": "Artificial Intelligence",
+          "skill_norm": "artificial intelligence",
+          "job_mentions": 1944,
+          "share_of_skilled_jobs_pct": 9.42
+        },
+        {
+          "skill": "natural language processing",
+          "skill_norm": "natural language processing",
+          "job_mentions": 769,
+          "share_of_skilled_jobs_pct": 3.73
+        },
+        {
+          "skill": "ai",
+          "skill_norm": "ai",
+          "job_mentions": 691,
+          "share_of_skilled_jobs_pct": 3.35
+        },
+        {
+          "skill": "Generative Ai",
+          "skill_norm": "generative ai",
+          "job_mentions": 458,
+          "share_of_skilled_jobs_pct": 2.22
+        },
+        {
+          "skill": "deep learning",
+          "skill_norm": "deep learning",
+          "job_mentions": 456,
+          "share_of_skilled_jobs_pct": 2.21
+        },
+        {
+          "skill": "LLM",
+          "skill_norm": "llm",
+          "job_mentions": 307,
+          "share_of_skilled_jobs_pct": 1.49
+        },
+        {
+          "skill": "Tensorflow",
+          "skill_norm": "tensorflow",
+          "job_mentions": 264,
+          "share_of_skilled_jobs_pct": 1.28
+        },
+        {
+          "skill": "Computer vision",
+          "skill_norm": "computer vision",
+          "job_mentions": 259,
+          "share_of_skilled_jobs_pct": 1.26
+        },
+        {
+          "skill": "Pytorch",
+          "skill_norm": "pytorch",
+          "job_mentions": 142,
+          "share_of_skilled_jobs_pct": 0.69
+        },
+        {
+          "skill": "scikit-learn",
+          "skill_norm": "scikit-learn",
+          "job_mentions": 102,
+          "share_of_skilled_jobs_pct": 0.49
+        },
+        {
+          "skill": "Gen AI",
+          "skill_norm": "gen ai",
+          "job_mentions": 95,
+          "share_of_skilled_jobs_pct": 0.46
+        },
+        {
+          "skill": "NLP",
+          "skill_norm": "nlp",
+          "job_mentions": 51,
+          "share_of_skilled_jobs_pct": 0.25
+        }
+      ]
+    },
+    "data_science_skills": {
+      "jobs_mentioning_any_ds_bi": 6739,
+      "share_of_skilled_jobs_pct": 32.66,
+      "skills": [
+        {
+          "skill": "Data analysis",
+          "skill_norm": "data analysis",
+          "job_mentions": 3510,
+          "share_of_skilled_jobs_pct": 17.01
+        },
+        {
+          "skill": "power bi",
+          "skill_norm": "power bi",
+          "job_mentions": 1024,
+          "share_of_skilled_jobs_pct": 4.96
+        },
+        {
+          "skill": "Data modeling",
+          "skill_norm": "data modeling",
+          "job_mentions": 971,
+          "share_of_skilled_jobs_pct": 4.71
+        },
+        {
+          "skill": "data science",
+          "skill_norm": "data science",
+          "job_mentions": 866,
+          "share_of_skilled_jobs_pct": 4.2
+        },
+        {
+          "skill": "data analytics",
+          "skill_norm": "data analytics",
+          "job_mentions": 729,
+          "share_of_skilled_jobs_pct": 3.53
+        },
+        {
+          "skill": "Business intelligence",
+          "skill_norm": "business intelligence",
+          "job_mentions": 625,
+          "share_of_skilled_jobs_pct": 3.03
+        },
+        {
+          "skill": "Excel",
+          "skill_norm": "excel",
+          "job_mentions": 541,
+          "share_of_skilled_jobs_pct": 2.62
+        },
+        {
+          "skill": "data visualization",
+          "skill_norm": "data visualization",
+          "job_mentions": 372,
+          "share_of_skilled_jobs_pct": 1.8
+        },
+        {
+          "skill": "Tableau",
+          "skill_norm": "tableau",
+          "job_mentions": 315,
+          "share_of_skilled_jobs_pct": 1.53
+        },
+        {
+          "skill": "numpy",
+          "skill_norm": "numpy",
+          "job_mentions": 151,
+          "share_of_skilled_jobs_pct": 0.73
+        },
+        {
+          "skill": "Statistics",
+          "skill_norm": "statistics",
+          "job_mentions": 126,
+          "share_of_skilled_jobs_pct": 0.61
+        },
+        {
+          "skill": "Pandas",
+          "skill_norm": "pandas",
+          "job_mentions": 91,
+          "share_of_skilled_jobs_pct": 0.44
+        }
+      ]
+    },
+    "web_development_skills": {
+      "jobs_mentioning_any_web": 1738,
+      "share_of_skilled_jobs_pct": 8.42,
+      "skills": [
+        {
+          "skill": "Javascript",
+          "skill_norm": "javascript",
+          "job_mentions": 803,
+          "share_of_skilled_jobs_pct": 3.89
+        },
+        {
+          "skill": "HTML",
+          "skill_norm": "html",
+          "job_mentions": 384,
+          "share_of_skilled_jobs_pct": 1.86
+        },
+        {
+          "skill": "Django",
+          "skill_norm": "django",
+          "job_mentions": 315,
+          "share_of_skilled_jobs_pct": 1.53
+        },
+        {
+          "skill": "css",
+          "skill_norm": "css",
+          "job_mentions": 294,
+          "share_of_skilled_jobs_pct": 1.42
+        },
+        {
+          "skill": "Angular",
+          "skill_norm": "angular",
+          "job_mentions": 125,
+          "share_of_skilled_jobs_pct": 0.61
+        },
+        {
+          "skill": "Web development",
+          "skill_norm": "web development",
+          "job_mentions": 123,
+          "share_of_skilled_jobs_pct": 0.6
+        },
+        {
+          "skill": "Flask",
+          "skill_norm": "flask",
+          "job_mentions": 82,
+          "share_of_skilled_jobs_pct": 0.4
+        },
+        {
+          "skill": "react",
+          "skill_norm": "react",
+          "job_mentions": 77,
+          "share_of_skilled_jobs_pct": 0.37
+        },
+        {
+          "skill": "Node.Js",
+          "skill_norm": "node.js",
+          "job_mentions": 57,
+          "share_of_skilled_jobs_pct": 0.28
+        },
+        {
+          "skill": "Typescript",
+          "skill_norm": "typescript",
+          "job_mentions": 39,
+          "share_of_skilled_jobs_pct": 0.19
+        },
+        {
+          "skill": "REST API",
+          "skill_norm": "rest api",
+          "job_mentions": 27,
+          "share_of_skilled_jobs_pct": 0.13
+        },
+        {
+          "skill": "FastAPI",
+          "skill_norm": "fastapi",
+          "job_mentions": 22,
+          "share_of_skilled_jobs_pct": 0.11
+        }
+      ]
+    },
+    "top_15_cooccurring_pairs": [
+      {
+        "skill_a": "Machine learning",
+        "skill_b": "Python",
+        "pair_label": "Machine learning + Python",
+        "cooccurrence_count": 1051,
+        "share_of_skilled_jobs_pct": 5.09
+      },
+      {
+        "skill_a": "Python",
+        "skill_b": "SQL",
+        "pair_label": "Python + SQL",
+        "cooccurrence_count": 973,
+        "share_of_skilled_jobs_pct": 4.72
+      },
+      {
+        "skill_a": "Artificial Intelligence",
+        "skill_b": "Machine learning",
+        "pair_label": "Artificial Intelligence + Machine learning",
+        "cooccurrence_count": 843,
+        "share_of_skilled_jobs_pct": 4.09
+      },
+      {
+        "skill_a": "Analytical",
+        "skill_b": "Data analysis",
+        "pair_label": "Analytical + Data analysis",
+        "cooccurrence_count": 706,
+        "share_of_skilled_jobs_pct": 3.42
+      },
+      {
+        "skill_a": "Artificial Intelligence",
+        "skill_b": "Python",
+        "pair_label": "Artificial Intelligence + Python",
+        "cooccurrence_count": 647,
+        "share_of_skilled_jobs_pct": 3.14
+      },
+      {
+        "skill_a": "Business analysis",
+        "skill_b": "Project management",
+        "pair_label": "Business analysis + Project management",
+        "cooccurrence_count": 587,
+        "share_of_skilled_jobs_pct": 2.84
+      },
+      {
+        "skill_a": "Machine learning",
+        "skill_b": "natural language processing",
+        "pair_label": "Machine learning + natural language processing",
+        "cooccurrence_count": 559,
+        "share_of_skilled_jobs_pct": 2.71
+      },
+      {
+        "skill_a": "data science",
+        "skill_b": "Machine learning",
+        "pair_label": "data science + Machine learning",
+        "cooccurrence_count": 532,
+        "share_of_skilled_jobs_pct": 2.58
+      },
+      {
+        "skill_a": "Computer science",
+        "skill_b": "Machine learning",
+        "pair_label": "Computer science + Machine learning",
+        "cooccurrence_count": 522,
+        "share_of_skilled_jobs_pct": 2.53
+      },
+      {
+        "skill_a": "Data analysis",
+        "skill_b": "Python",
+        "pair_label": "Data analysis + Python",
+        "cooccurrence_count": 502,
+        "share_of_skilled_jobs_pct": 2.43
+      },
+      {
+        "skill_a": "Data",
+        "skill_b": "Python",
+        "pair_label": "Data + Python",
+        "cooccurrence_count": 499,
+        "share_of_skilled_jobs_pct": 2.42
+      },
+      {
+        "skill_a": "natural language processing",
+        "skill_b": "Python",
+        "pair_label": "natural language processing + Python",
+        "cooccurrence_count": 463,
+        "share_of_skilled_jobs_pct": 2.24
+      },
+      {
+        "skill_a": "Data Engineering",
+        "skill_b": "Python",
+        "pair_label": "Data Engineering + Python",
+        "cooccurrence_count": 452,
+        "share_of_skilled_jobs_pct": 2.19
+      },
+      {
+        "skill_a": "Data analysis",
+        "skill_b": "Machine learning",
+        "pair_label": "Data analysis + Machine learning",
+        "cooccurrence_count": 440,
+        "share_of_skilled_jobs_pct": 2.13
+      },
+      {
+        "skill_a": "Business analysis",
+        "skill_b": "Data analysis",
+        "pair_label": "Business analysis + Data analysis",
+        "cooccurrence_count": 431,
+        "share_of_skilled_jobs_pct": 2.09
+      }
+    ]
+  },
+  "experience_analysis": {
+    "tier_distribution": [
+      {
+        "experience_tier": "Fresher",
+        "job_count": 34,
+        "share_pct": 0.16
+      },
+      {
+        "experience_tier": "Junior (0-2 Yrs)",
+        "job_count": 5780,
+        "share_pct": 27.36
+      },
+      {
+        "experience_tier": "Mid (3-5 Yrs)",
+        "job_count": 8915,
+        "share_pct": 42.21
+      },
+      {
+        "experience_tier": "Senior (6-8 Yrs)",
+        "job_count": 4254,
+        "share_pct": 20.14
+      },
+      {
+        "experience_tier": "Lead/Architect (9+ Yrs)",
+        "job_count": 1728,
+        "share_pct": 8.18
+      },
+      {
+        "experience_tier": "Unknown / Unparsed",
+        "job_count": 412,
+        "share_pct": 1.95
+      }
+    ],
+    "fresher_friendly_min_le_1yr_count": 3109,
+    "fresher_friendly_min_le_1yr_pct": 14.72,
+    "strict_fresher_0_0_count": 34,
+    "unparsed_or_missing_exp_count": 412,
+    "by_role_category": [
+      {
+        "role_category": "Data Scientist",
+        "total_jobs": 5726,
+        "valid_exp_jobs": 5638,
+        "mean_midpoint_yrs": 6.8,
+        "median_midpoint_yrs": 6.5,
+        "median_min_yrs": 5.0,
+        "fresher_friendly_count": 585,
+        "fresher_friendly_pct": 10.22,
+        "tier_counts": {
+          "Senior (6-8 Yrs)": 1366,
+          "Mid (3-5 Yrs)": 2631,
+          "Lead/Architect (9+ Yrs)": 486,
+          "Junior (0-2 Yrs)": 1147,
+          "Unknown / Unparsed": 88,
+          "Fresher": 8
+        }
+      },
+      {
+        "role_category": "Data Analyst",
+        "total_jobs": 4451,
+        "valid_exp_jobs": 4313,
+        "mean_midpoint_yrs": 5.26,
+        "median_midpoint_yrs": 4.5,
+        "median_min_yrs": 3.0,
+        "fresher_friendly_count": 1114,
+        "fresher_friendly_pct": 25.03,
+        "tier_counts": {
+          "Junior (0-2 Yrs)": 1839,
+          "Mid (3-5 Yrs)": 1705,
+          "Senior (6-8 Yrs)": 542,
+          "Lead/Architect (9+ Yrs)": 214,
+          "Unknown / Unparsed": 138,
+          "Fresher": 13
+        }
+      },
+      {
+        "role_category": "Business Analyst",
+        "total_jobs": 4122,
+        "valid_exp_jobs": 4075,
+        "mean_midpoint_yrs": 6.42,
+        "median_midpoint_yrs": 6.0,
+        "median_min_yrs": 4.0,
+        "fresher_friendly_count": 584,
+        "fresher_friendly_pct": 14.17,
+        "tier_counts": {
+          "Junior (0-2 Yrs)": 1157,
+          "Senior (6-8 Yrs)": 887,
+          "Mid (3-5 Yrs)": 1673,
+          "Lead/Architect (9+ Yrs)": 353,
+          "Fresher": 5,
+          "Unknown / Unparsed": 47
+        }
+      },
+      {
+        "role_category": "Machine Learning Engineer",
+        "total_jobs": 3605,
+        "valid_exp_jobs": 3512,
+        "mean_midpoint_yrs": 6.85,
+        "median_midpoint_yrs": 6.5,
+        "median_min_yrs": 4.0,
+        "fresher_friendly_count": 518,
+        "fresher_friendly_pct": 14.37,
+        "tier_counts": {
+          "Mid (3-5 Yrs)": 1359,
+          "Senior (6-8 Yrs)": 703,
+          "Lead/Architect (9+ Yrs)": 463,
+          "Junior (0-2 Yrs)": 980,
+          "Unknown / Unparsed": 93,
+          "Fresher": 7
+        }
+      },
+      {
+        "role_category": "Data Engineer",
+        "total_jobs": 1700,
+        "valid_exp_jobs": 1684,
+        "mean_midpoint_yrs": 7.21,
+        "median_midpoint_yrs": 7.0,
+        "median_min_yrs": 5.0,
+        "fresher_friendly_count": 112,
+        "fresher_friendly_pct": 6.59,
+        "tier_counts": {
+          "Mid (3-5 Yrs)": 817,
+          "Lead/Architect (9+ Yrs)": 174,
+          "Junior (0-2 Yrs)": 261,
+          "Senior (6-8 Yrs)": 432,
+          "Unknown / Unparsed": 16
+        }
+      },
+      {
+        "role_category": "Python Developer",
+        "total_jobs": 1519,
+        "valid_exp_jobs": 1489,
+        "mean_midpoint_yrs": 6.02,
+        "median_midpoint_yrs": 6.0,
+        "median_min_yrs": 4.0,
+        "fresher_friendly_count": 196,
+        "fresher_friendly_pct": 12.9,
+        "tier_counts": {
+          "Mid (3-5 Yrs)": 730,
+          "Senior (6-8 Yrs)": 324,
+          "Junior (0-2 Yrs)": 396,
+          "Unknown / Unparsed": 30,
+          "Lead/Architect (9+ Yrs)": 38,
+          "Fresher": 1
+        }
+      }
+    ]
+  },
+  "city_analysis": {
+    "total_standardized_cities": 40,
+    "top_5_cities_share_pct": 61.47,
+    "top_10_cities_share_pct": 97.34,
+    "top_10_cities": [
+      {
+        "city": "Mumbai",
+        "job_count": 3171,
+        "share_pct": 15.01,
+        "top_role": "Data Scientist",
+        "remote_hybrid_pct": 7.95,
+        "disclosed_salary_n": 331,
+        "median_salary_lpa": 12.5,
+        "mean_salary_lpa": 15.51
+      },
+      {
+        "city": "Bangalore",
+        "job_count": 2820,
+        "share_pct": 13.35,
+        "top_role": "Data Scientist",
+        "remote_hybrid_pct": 9.72,
+        "disclosed_salary_n": 237,
+        "median_salary_lpa": 16.5,
+        "mean_salary_lpa": 16.09
+      },
+      {
+        "city": "Noida",
+        "job_count": 2500,
+        "share_pct": 11.84,
+        "top_role": "Data Scientist",
+        "remote_hybrid_pct": 9.44,
+        "disclosed_salary_n": 270,
+        "median_salary_lpa": 10.0,
+        "mean_salary_lpa": 13.11
+      },
+      {
+        "city": "Pune",
+        "job_count": 2300,
+        "share_pct": 10.89,
+        "top_role": "Data Scientist",
+        "remote_hybrid_pct": 19.48,
+        "disclosed_salary_n": 290,
+        "median_salary_lpa": 18.12,
+        "mean_salary_lpa": 18.21
+      },
+      {
+        "city": "Gurgaon",
+        "job_count": 2194,
+        "share_pct": 10.39,
+        "top_role": "Data Scientist",
+        "remote_hybrid_pct": 7.93,
+        "disclosed_salary_n": 194,
+        "median_salary_lpa": 13.25,
+        "mean_salary_lpa": 14.78
+      },
+      {
+        "city": "Chennai",
+        "job_count": 2135,
+        "share_pct": 10.11,
+        "top_role": "Data Scientist",
+        "remote_hybrid_pct": 14.0,
+        "disclosed_salary_n": 293,
+        "median_salary_lpa": 15.0,
+        "mean_salary_lpa": 16.2
+      },
+      {
+        "city": "Remote",
+        "job_count": 2008,
+        "share_pct": 9.51,
+        "top_role": "Data Scientist",
+        "remote_hybrid_pct": 100.0,
+        "disclosed_salary_n": 106,
+        "median_salary_lpa": 15.0,
+        "mean_salary_lpa": 14.89
+      },
+      {
+        "city": "Kolkata",
+        "job_count": 1492,
+        "share_pct": 7.06,
+        "top_role": "Data Analyst",
+        "remote_hybrid_pct": 6.97,
+        "disclosed_salary_n": 148,
+        "median_salary_lpa": 7.62,
+        "mean_salary_lpa": 10.88
+      },
+      {
+        "city": "Ahmedabad",
+        "job_count": 1337,
+        "share_pct": 6.33,
+        "top_role": "Data Analyst",
+        "remote_hybrid_pct": 3.44,
+        "disclosed_salary_n": 140,
+        "median_salary_lpa": 6.5,
+        "mean_salary_lpa": 8.56
+      },
+      {
+        "city": "Delhi",
+        "job_count": 605,
+        "share_pct": 2.86,
+        "top_role": "Business Analyst",
+        "remote_hybrid_pct": 8.6,
+        "disclosed_salary_n": 68,
+        "median_salary_lpa": 11.5,
+        "mean_salary_lpa": 13.6
+      }
+    ],
+    "remote_hybrid_total": 4084,
+    "remote_hybrid_pct": 19.33,
+    "hyderabad_sampling_note": "Hyderabad has 436 clean listings because the original scraper queried fewer Hyderabad pages (`scraped_city == 'Hyderabad'` had only 80 raw rows), so Hyderabad volume reflects scraping coverage rather than true market rank."
+  },
+  "company_analysis": {
+    "unique_companies": 6992,
+    "missing_company_name_count": 1,
+    "top_10_companies_share_pct": 11.01,
+    "top_20_companies_share_pct": 15.08,
+    "company_size_distribution": [
+      {
+        "company_size_bucket": "Small/Startup (<100)",
+        "job_count": 17273,
+        "share_pct": 81.77
+      },
+      {
+        "company_size_bucket": "Large (1000+)",
+        "job_count": 3785,
+        "share_pct": 17.92
+      },
+      {
+        "company_size_bucket": "Mid (100-999)",
+        "job_count": 65,
+        "share_pct": 0.31
+      }
+    ],
+    "overall_rating_stats": {
+      "mean": 3.59,
+      "median": 3.6,
+      "min": 1.0,
+      "max": 5.0
+    },
+    "rating_by_company_size": {
+      "Large (1000+)": 3.57,
+      "Small/Startup (<100)": 3.59,
+      "Mid (100-999)": 3.56
+    },
+    "rating_vs_salary_pearson_r": -0.012,
+    "top_15_hiring_companies": [
+      {
+        "company_name": "Tata Consultancy Services",
+        "job_count": 502,
+        "share_pct": 2.38,
+        "avg_rating": 3.3,
+        "disclosed_salary_n": 70,
+        "median_salary_lpa": 15.0
+      },
+      {
+        "company_name": "Accenture",
+        "job_count": 434,
+        "share_pct": 2.05,
+        "avg_rating": 3.7,
+        "disclosed_salary_n": 2,
+        "median_salary_lpa": 11.0
+      },
+      {
+        "company_name": "EY",
+        "job_count": 331,
+        "share_pct": 1.57,
+        "avg_rating": 3.4,
+        "disclosed_salary_n": 13,
+        "median_salary_lpa": 17.5
+      },
+      {
+        "company_name": "Leading Client",
+        "job_count": 226,
+        "share_pct": 1.07,
+        "avg_rating": 3.6,
+        "disclosed_salary_n": 1,
+        "median_salary_lpa": 27.5
+      },
+      {
+        "company_name": "Capgemini",
+        "job_count": 167,
+        "share_pct": 0.79,
+        "avg_rating": 3.61,
+        "disclosed_salary_n": 14,
+        "median_salary_lpa": 11.12
+      },
+      {
+        "company_name": "Infosys",
+        "job_count": 167,
+        "share_pct": 0.79,
+        "avg_rating": 3.51,
+        "disclosed_salary_n": 13,
+        "median_salary_lpa": 15.0
+      },
+      {
+        "company_name": "Logic Planet",
+        "job_count": 140,
+        "share_pct": 0.66,
+        "avg_rating": 2.8,
+        "disclosed_salary_n": 0,
+        "median_salary_lpa": null
+      },
+      {
+        "company_name": "Hexaware Technologies",
+        "job_count": 125,
+        "share_pct": 0.59,
+        "avg_rating": 3.4,
+        "disclosed_salary_n": 13,
+        "median_salary_lpa": 17.0
+      },
+      {
+        "company_name": "Sparix Global",
+        "job_count": 124,
+        "share_pct": 0.59,
+        "avg_rating": 5.0,
+        "disclosed_salary_n": 0,
+        "median_salary_lpa": null
+      },
+      {
+        "company_name": "Paytm",
+        "job_count": 109,
+        "share_pct": 0.52,
+        "avg_rating": 3.2,
+        "disclosed_salary_n": 0,
+        "median_salary_lpa": null
+      },
+      {
+        "company_name": "Photon",
+        "job_count": 104,
+        "share_pct": 0.49,
+        "avg_rating": 4.1,
+        "disclosed_salary_n": 3,
+        "median_salary_lpa": 20.0
+      },
+      {
+        "company_name": "Fractal Analytics",
+        "job_count": 93,
+        "share_pct": 0.44,
+        "avg_rating": 4.0,
+        "disclosed_salary_n": 2,
+        "median_salary_lpa": 31.25
+      },
+      {
+        "company_name": "Diverse Lynx",
+        "job_count": 93,
+        "share_pct": 0.44,
+        "avg_rating": 3.4,
+        "disclosed_salary_n": 0,
+        "median_salary_lpa": null
+      },
+      {
+        "company_name": "Crisil",
+        "job_count": 88,
+        "share_pct": 0.42,
+        "avg_rating": 3.6,
+        "disclosed_salary_n": 0,
+        "median_salary_lpa": null
+      },
+      {
+        "company_name": "Nagarro",
+        "job_count": 85,
+        "share_pct": 0.4,
+        "avg_rating": 3.9,
+        "disclosed_salary_n": 0,
+        "median_salary_lpa": null
+      }
+    ],
+    "top_15_highest_paying_companies_min_5_disclosed": [
+      {
+        "company_name": "US MNC (Analytics)",
+        "n": 5,
+        "mean": 31.5,
+        "median": 32.5,
+        "std": 5.18,
+        "min": 22.5,
+        "p10": 26.5,
+        "q25": 32.5,
+        "q75": 35.0,
+        "p90": 35.0,
+        "max": 35.0,
+        "iqr": 2.5,
+        "upper_outlier_fence": 38.75,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 5,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "EXL",
+        "n": 9,
+        "mean": 29.06,
+        "median": 32.5,
+        "std": 4.95,
+        "min": 22.5,
+        "p10": 22.9,
+        "q25": 23.5,
+        "q75": 32.5,
+        "p90": 33.0,
+        "max": 35.0,
+        "iqr": 9.0,
+        "upper_outlier_fence": 46.0,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 22,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "KPI Partners",
+        "n": 9,
+        "mean": 30.81,
+        "median": 30.0,
+        "std": 7.25,
+        "min": 21.0,
+        "p10": 22.2,
+        "q25": 27.5,
+        "q75": 35.0,
+        "p90": 37.0,
+        "max": 45.0,
+        "iqr": 7.5,
+        "upper_outlier_fence": 46.25,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 13,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "Calsoft",
+        "n": 5,
+        "mean": 26.65,
+        "median": 30.0,
+        "std": 8.49,
+        "min": 12.0,
+        "p10": 18.2,
+        "q25": 27.5,
+        "q75": 30.0,
+        "p90": 32.25,
+        "max": 33.75,
+        "iqr": 2.5,
+        "upper_outlier_fence": 33.75,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 15,
+        "avg_rating": 2.8
+      },
+      {
+        "company_name": "client of Kaizen",
+        "n": 12,
+        "mean": 22.38,
+        "median": 29.38,
+        "std": 13.12,
+        "min": 3.5,
+        "p10": 4.05,
+        "q25": 9.0,
+        "q75": 33.75,
+        "p90": 33.75,
+        "max": 33.75,
+        "iqr": 24.75,
+        "upper_outlier_fence": 70.88,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 12,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "Optum",
+        "n": 11,
+        "mean": 35.11,
+        "median": 27.5,
+        "std": 15.25,
+        "min": 13.25,
+        "p10": 20.5,
+        "q25": 25.0,
+        "q75": 47.5,
+        "p90": 52.5,
+        "max": 60.0,
+        "iqr": 22.5,
+        "upper_outlier_fence": 81.25,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 61,
+        "avg_rating": 4.0
+      },
+      {
+        "company_name": "US MNC (analytics)",
+        "n": 38,
+        "mean": 28.39,
+        "median": 27.5,
+        "std": 9.11,
+        "min": 20.0,
+        "p10": 20.0,
+        "q25": 22.5,
+        "q75": 32.5,
+        "p90": 45.75,
+        "max": 50.0,
+        "iqr": 10.0,
+        "upper_outlier_fence": 47.5,
+        "outlier_count": 2,
+        "outlier_share_pct": 5.26,
+        "total_jobs": 38,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "Kiash Solutions LLP",
+        "n": 5,
+        "mean": 25.6,
+        "median": 27.5,
+        "std": 6.55,
+        "min": 17.5,
+        "p10": 18.7,
+        "q25": 20.5,
+        "q75": 28.75,
+        "p90": 31.75,
+        "max": 33.75,
+        "iqr": 8.25,
+        "upper_outlier_fence": 41.12,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 8,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "Sunovaa Tech",
+        "n": 5,
+        "mean": 24.6,
+        "median": 26.25,
+        "std": 9.01,
+        "min": 10.0,
+        "p10": 15.2,
+        "q25": 23.0,
+        "q75": 31.25,
+        "p90": 32.0,
+        "max": 32.5,
+        "iqr": 8.25,
+        "upper_outlier_fence": 43.62,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 5,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "IT Company",
+        "n": 6,
+        "mean": 22.25,
+        "median": 25.62,
+        "std": 9.31,
+        "min": 7.25,
+        "p10": 11.12,
+        "q25": 17.5,
+        "q75": 27.19,
+        "p90": 30.0,
+        "max": 32.5,
+        "iqr": 9.69,
+        "upper_outlier_fence": 41.72,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 14,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "Black and white Business Solutions",
+        "n": 6,
+        "mean": 26.79,
+        "median": 25.5,
+        "std": 5.34,
+        "min": 21.0,
+        "p10": 21.75,
+        "q25": 23.25,
+        "q75": 29.81,
+        "p90": 33.12,
+        "max": 35.0,
+        "iqr": 6.56,
+        "upper_outlier_fence": 39.66,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 12,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "India's Largest IT Service Provider",
+        "n": 6,
+        "mean": 25.0,
+        "median": 25.0,
+        "std": 0.0,
+        "min": 25.0,
+        "p10": 25.0,
+        "q25": 25.0,
+        "q75": 25.0,
+        "p90": 25.0,
+        "max": 25.0,
+        "iqr": 0.0,
+        "upper_outlier_fence": 25.0,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 6,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "Black and white Business Solution",
+        "n": 12,
+        "mean": 24.23,
+        "median": 24.75,
+        "std": 9.51,
+        "min": 2.5,
+        "p10": 15.25,
+        "q25": 20.31,
+        "q75": 32.5,
+        "p90": 34.75,
+        "max": 35.0,
+        "iqr": 12.19,
+        "upper_outlier_fence": 50.78,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 13,
+        "avg_rating": 3.6
+      },
+      {
+        "company_name": "Epam Systems",
+        "n": 8,
+        "mean": 23.66,
+        "median": 23.12,
+        "std": 4.73,
+        "min": 15.0,
+        "p10": 18.85,
+        "q25": 22.0,
+        "q75": 27.5,
+        "p90": 28.25,
+        "max": 30.0,
+        "iqr": 5.5,
+        "upper_outlier_fence": 35.75,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 17,
+        "avg_rating": 3.7
+      },
+      {
+        "company_name": "client of kaizen",
+        "n": 8,
+        "mean": 22.5,
+        "median": 22.5,
+        "std": 0.0,
+        "min": 22.5,
+        "p10": 22.5,
+        "q25": 22.5,
+        "q75": 22.5,
+        "p90": 22.5,
+        "max": 22.5,
+        "iqr": 0.0,
+        "upper_outlier_fence": 22.5,
+        "outlier_count": 0,
+        "outlier_share_pct": 0.0,
+        "total_jobs": 8,
+        "avg_rating": 3.6
+      }
+    ]
+  },
+  "key_business_findings": [
+    {
+      "id": 1,
+      "title": "Core Data Science & Analytics Roles Dominate Two-Thirds of Market Demand",
+      "supporting_numbers": "Data Scientist (5,726; 27.11%), Data Analyst (4,451; 21.07%), and Business Analyst (4,122; 19.51%) account for 67.69% (14,299 / 21,123) of all tech job postings, compared to Machine Learning Engineer (3,605; 17.07%), Data Engineer (1,700; 8.05%), and Python Developer (1,519; 7.19%).",
+      "why_it_matters": "Employers are heavily indexing on analytical decision-making and predictive modeling talent over standalone Python software engineering.",
+      "practical_interpretation": "Job seekers and training programs gain the widest funnel by pairing Python/SQL analytics fundamentals with domain business problem-solving."
+    },
+    {
+      "id": 2,
+      "title": "Severe Salary Non-Disclosure (89.55%) Requires Careful Compensation Benchmarking",
+      "supporting_numbers": "Only 2,208 of 21,123 listings (10.45%) disclose valid paid compensation; 18,915 listings are undisclosed (including 271 'Unpaid' and 2 '0 PA' records excluded from salary stats).",
+      "why_it_matters": "Treating disclosed salaries as universal market truth introduces self-selection bias, as larger MNCs frequently omit pay bands while mid-sized firms or niche openings advertise ranges.",
+      "practical_interpretation": "Use disclosed benchmarks (median \u20b913.50 LPA, mean \u20b915.06 LPA) alongside role/city context rather than assuming undisclosed enterprise roles pay identically."
+    },
+    {
+      "id": 3,
+      "title": "Right-Skewed Compensation Distribution Shows Senior & Leadership Premium",
+      "supporting_numbers": "Across 2,208 valid disclosed jobs, mean salary (\u20b915.06 LPA) exceeds median (\u20b913.5 LPA), with IQR \u20b96.25\u2013\u20b922.5 LPA, P90 at \u20b927.5 LPA, and 23 high-pay outliers above \u20b946.88 LPA (max \u20b987.5 LPA).",
+      "why_it_matters": "Arithmetic averages overstate typical mid-career compensation due to high-earning AI/Architecture leadership packages.",
+      "practical_interpretation": "Compensation teams and candidates should anchor negotiations on role- and experience-specific medians and IQRs rather than headline averages."
+    },
+    {
+      "id": 4,
+      "title": "Data Scientists & Data Engineers Lead Median Pay; ML Roles Show Widest Upside Spread",
+      "supporting_numbers": "Data Scientist (median \u20b917.5 LPA, mean \u20b918.58 LPA, n=612) and Data Engineer (median \u20b917.5 LPA, mean \u20b917.46 LPA, n=175) tie for highest median pay, ahead of Python Developer (\u20b915.0 LPA, n=196), Machine Learning Engineer (median \u20b913.38 LPA, mean \u20b916.3 LPA, Q25\u2013Q75 \u20b95.5\u2013\u20b922.5 LPA, n=366), Business Analyst (\u20b912.0 LPA, n=373), and Data Analyst (\u20b96.5 LPA, n=486). Both Data Scientist and ML Engineer reach P90 = \u20b932.5 LPA.",
+      "why_it_matters": "Production data science and data engineering command a \u20b95.5\u2013\u20b911.0 LPA median premium over Data Analyst roles, while ML roles span both junior stipends and top-decile AI packages.",
+      "practical_interpretation": "Analysts seeking higher compensation gain the strongest leverage by adding data engineering pipelines or senior ML modeling capabilities."
+    },
+    {
+      "id": 5,
+      "title": "Experience Correlates Strongly with Pay \u2014 Without Implying Pure Tenure Causation",
+      "supporting_numbers": "On 2,143 disclosed roles with valid experience bounds, Pearson r=0.6482 and Spearman rho=0.6828. Median pay climbs from \u20b94.5 LPA (Junior 0-2 Yrs, n=490) to \u20b913.5 LPA (Mid 3-5 Yrs, n=883), \u20b920.25 LPA (Senior 6-8 Yrs, n=591), and \u20b926.25 LPA (Lead/Architect 9+ Yrs, n=161).",
+      "why_it_matters": "Compensation rises more than 3\u00d7 from junior to lead tiers, though higher pay also reflects scope, architecture ownership, and domain specialization rather than years alone.",
+      "practical_interpretation": "Early-career professionals should prioritize high-leverage production projects over passive tenure to enter senior compensation bands sooner."
+    },
+    {
+      "id": 6,
+      "title": "Strict Zero-Experience Fresher Roles Are Scarce; Market Targets Mid-Career Talent",
+      "supporting_numbers": "Only 34 listings (0.16%) strictly specify 0\u20130 Yrs, though 3,109 listings (14.72%) accept \u22641 Yr minimum experience. Mid-level (3-5 Yrs) leads at 8,915 jobs (42.21%), followed by Junior (0-2 Yrs) at 5,780.",
+      "why_it_matters": "Fresh graduates face intense competition because employers overwhelmingly seek plug-and-play contributors with 2\u20135 years of experience.",
+      "practical_interpretation": "Entry-level candidates should target Junior (0-2 Yrs) and \u22641 Yr roles\u2014especially Data Analyst and Python Developer tracks\u2014backed by verifiable portfolio/internship artifacts."
+    },
+    {
+      "id": 7,
+      "title": "Python & SQL Form the Non-Negotiable Technical Core Across Roles",
+      "supporting_numbers": "Among 20,636 jobs listing skills, Python appears in 3,740 (18.12%) and SQL in 2,571 (12.46%), with ('Python' + 'SQL') co-occurring in 973 jobs and ('Machine Learning' + 'Python') in 1,051 jobs.",
+      "why_it_matters": "Python and SQL serve as the universal connective layer across Data Science, ML Engineering, Data Engineering, and Analytics.",
+      "practical_interpretation": "Every technical upskilling track should treat Python + SQL mastery as mandatory baseline before branching into cloud, BI, or deep learning stacks."
+    },
+    {
+      "id": 8,
+      "title": "AI/ML & GenAI Demand Surpasses Pure Web Development Within This Data/Tech Cohort",
+      "supporting_numbers": "AI/ML skills appear in 5,060 skilled listings (24.52%)\u2014including Machine Learning (3,121), Artificial Intelligence (1,944), NLP/Natural Language Processing (820 combined), Generative AI/Gen AI (553 combined), Deep Learning (456), and LLM (307)\u2014versus 1,738 (8.42%) mentioning web dev tokens (JavaScript 803, HTML 384, Django 315, CSS 295).",
+      "why_it_matters": "Within data-centric Indian tech hiring, GenAI/NLP and production ML workflows have become mainstream employer requirements.",
+      "practical_interpretation": "Engineers combining Python backend APIs (Django/Flask/FastAPI) with LLM/NLP integration bridge a high-demand intersection."
+    },
+    {
+      "id": 9,
+      "title": "Geographic Hiring Concentrates in Top Metro Hubs While Remote/Hybrid Accounts for Nearly 1 in 5 Jobs",
+      "supporting_numbers": "The top 5 city buckets\u2014Mumbai (3,171), Bangalore (2,820), Noida (2,500), Pune (2,300), and Gurgaon (2,194)\u2014capture 61.47% of demand, and the top 10 capture 97.34%. Across work modes, On-site represents 17,039 (80.67%), while Remote (2,110) and Hybrid (1,974) total 4,084 (19.33%). Note: Hyderabad (436) reflects scraper page limits.",
+      "why_it_matters": "Return-to-office norms remain dominant (80.67% on-site), making metro presence a decisive advantage while still leaving ~4,084 flexible roles.",
+      "practical_interpretation": "Candidates outside Tier-1 hubs should filter explicitly for the 2,110 Remote roles and NCR/Mumbai/Bangalore hybrid postings."
+    },
+    {
+      "id": 10,
+      "title": "Hyderabad, Pune & Bangalore Lead Disclosed Salary Benchmarks Over Tier-2 Hubs",
+      "supporting_numbers": "Among cities with \u226510 disclosed salaries, Hyderabad posts median \u20b920.0 LPA (mean \u20b919.86 LPA, n=120), followed by Pune (median \u20b918.12 LPA, n=290) and Bangalore (median \u20b916.5 LPA, n=237), whereas Kolkata (median \u20b97.62 LPA, n=148) and Ahmedabad (median \u20b96.5 LPA, n=140) sit below half of Tier-1 benchmarks. Note: Hyderabad's higher disclosed share (120/436) reflects scraper coverage bias toward senior postings.",
+      "why_it_matters": "Substantial geographic pay dispersion persists across Indian tech hubs, driven by differences in GCC/product-company mix vs. regional services and analyst hiring.",
+      "practical_interpretation": "Candidates and compensation teams should benchmark city-specific medians (accounting for sample size and disclosure mix) rather than relying on national averages."
+    },
+    {
+      "id": 11,
+      "title": "Highly Fragmented Employer Landscape Coexists with Large IT Consulting Anchors",
+      "supporting_numbers": "6,992 unique employers posted 21,123 jobs; the top 10 employers capture only 11.01% of demand (led by TCS: 502, Accenture: 434, EY: 331, 'Leading Client': 226, Capgemini: 167, Infosys: 167), while Small/Startup (<100) buckets account for 17,273 listings (81.77%). Some top-paying entries reflect anonymous recruiter labels (e.g., 'US MNC (analytics)', 'client of Kaizen') and casing variants.",
+      "why_it_matters": "Demand is broadly distributed across thousands of startups, GCCs, staffing agencies, and global consultancies rather than concentrated in a few employers.",
+      "practical_interpretation": "Job search pipelines should look beyond top-10 IT giants to mid-market/GCC employers (>88% of demand) while accounting for confidential staffing listings."
+    },
+    {
+      "id": 12,
+      "title": "Company Ratings Show Near-Zero Linear Correlation with Disclosed Compensation",
+      "supporting_numbers": "Employer ratings cluster tightly around mean 3.59\u2605 (median 3.6\u2605). Across 2,207 disclosed listings with ratings, Pearson r between rating and salary is -0.012.",
+      "why_it_matters": "Higher-rated workplaces do not automatically pay more, and high-paying employers do not necessarily carry higher employee ratings.",
+      "practical_interpretation": "Candidates should evaluate culture/rating and compensation as independent decision axes rather than treating glassdoor/ambitionbox-style ratings as a salary proxy."
+    }
+  ],
+  "generated_charts": [
+    "reports/charts/01_role_demand_distribution.html",
+    "reports/charts/02_top10_job_titles.html",
+    "reports/charts/03_salary_distribution.html",
+    "reports/charts/04_salary_by_role_category.html",
+    "reports/charts/05_salary_vs_experience.html",
+    "reports/charts/06_top20_skills_and_categories.html",
+    "reports/charts/07_skill_cooccurrence_pairs.html",
+    "reports/charts/08_experience_distribution_by_role.html",
+    "reports/charts/09_city_demand_and_salary.html",
+    "reports/charts/10_company_hiring_and_salary.html"
+  ]
+}
